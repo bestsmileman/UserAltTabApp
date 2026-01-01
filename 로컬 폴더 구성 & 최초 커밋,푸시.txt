@@ -1,0 +1,25 @@
+
+# 원하는 경로로 이동
+cd H:\AlTab\Release\UserAltTabApp
+
+# 깃 초기화
+git init
+
+# GitHub 원격 등록 (아주 GitHub 계정 bestsmileman 기준)
+git remote add origin https://github.com/bestsmileman/UserAltTabApp.git
+
+# 대화 첨부에서 받은 파일들을 폴더에 복사/저장한 뒤, 스테이징
+git add CustomAltTabPro_compact_v2_brand16.py
+git add README_UserAltTabApp_KR.md
+git add LICENSE_MIT.txt
+git add build_pyinstaller_brand16.cmd
+git add setup_inno_UserAltTabApp.iss
+
+# 최초 커밋
+git commit -m "feat: initial release sources, README, license, build and setup scripts"
+
+# 기본 브랜치를 main으로 만들고 푸시
+git branch -M main
+git push -u origin main
+
+
